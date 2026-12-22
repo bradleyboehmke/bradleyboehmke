@@ -22,9 +22,9 @@ The **[Data Science & AI Field Guide](https://bradleyboehmke.github.io/ds-ai-fie
 
 ## Courses
 
-- [Machine Learning Design for Business](https://github.com/bradleyboehmke/uc-bana-7075): MLOps, from data pipelines to CI/CD and monitoring
-- [Data Mining](https://github.com/bradleyboehmke/uc-bana-4080): Python, machine learning, and an introduction to generative AI
-- [Data Wrangling](https://github.com/bradleyboehmke/uc-bana-7025) and [Statistical Computing](https://github.com/bradleyboehmke/uc-bana-6043): Python foundations
+- [Machine Learning Design for Business](https://bradleyboehmke.github.io/ds-ai-field-guide/courses/bana-7075/): MLOps, from data pipelines to CI/CD and monitoring
+- [Data Mining](https://bradleyboehmke.github.io/ds-ai-field-guide/courses/bana-4080/): Python, machine learning, and an introduction to generative AI
+- [Data Wrangling](https://bradleyboehmke.github.io/ds-ai-field-guide/courses/bana-7025/) and [Statistical Computing](https://github.com/bradleyboehmke/uc-bana-6043): Python foundations
 
 ## Books and open source
 
